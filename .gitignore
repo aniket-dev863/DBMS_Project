@@ -1,0 +1,23 @@
+# --- Environment and Dependencies ---
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# --- Sensitive Data and Configuration ---
+.env
+
+# --- IDE and OS Files ---
+.vscode/
+.DS_Store
+
+# --- Database Specific Files ---
+dump/
+*.sql
+*.sqlite3
+*.db
+
+# --- Flask / Python Session and Temporary Files ---
+*.bak
+instance/
+.flaskenv
